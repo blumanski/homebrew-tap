@@ -1,8 +1,8 @@
 class Netkill < Formula
   desc "See which apps are using your internet connection, and stop them"
   homepage "https://github.com/blumanski/netkill"
-  url "https://github.com/blumanski/netkill/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "29d5bbc657ec020132b1664187ff4cdeba03aa7ff674b69213092648aed21445"
+  url "https://github.com/blumanski/netkill/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "e5596c90f0672dbafbf62fe5ba8484193958a5ff7e72dfafcdf0b168723fbcfa"
   license "MIT"
   head "https://github.com/blumanski/netkill.git", branch: "main"
 
